@@ -2,11 +2,15 @@
 
 namespace App\Http\Controllers;
 
+use App\Mail\ContactEnquirySubmitted;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Mail;
 
 class ContactEnquiryController extends Controller
 {
+    public const RECIPIENT_EMAIL = 'info@casaveeinteriors.com';
+
     /**
      * Handle an incoming project consultation and enquiry submission.
      */
@@ -28,9 +32,15 @@ class ContactEnquiryController extends Controller
             'attachments.*' => ['file', 'mimes:jpg,jpeg,png,webp,pdf', 'max:10240'],
         ]);
 
+        $uploadedFiles = $request->file('attachments', []);
+
+        Mail::to(self::RECIPIENT_EMAIL)->send(
+            new ContactEnquirySubmitted($validated, is_array($uploadedFiles) ? $uploadedFiles : [$uploadedFiles])
+        );
+
         return back()->with(
             'enquiry_submitted',
-            'Thank you, '.$validated['full_name'].'. Your project enquiry has been received by CasaVee Interiors. Our team will review your vision and be in touch shortly.'
+            'Thank you, '.$validated['full_name'].'. Your project enquiry has been sent to '.self::RECIPIENT_EMAIL.'. Our team will review your vision and be in touch shortly.'
         );
     }
 }

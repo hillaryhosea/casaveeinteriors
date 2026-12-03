@@ -5,11 +5,15 @@
     {{-- SECTION 1: FULL-SCREEN SHOWCASE OF THE COMPLETED HOUSE (PDF PAGE 9 ITEM 1) --}}
     <section class="relative min-h-[82vh] bg-casavee-black text-white overflow-hidden flex flex-col justify-between">
         <div class="absolute inset-0 z-0">
-            <img
-                src="{{ asset('storage/images/general/3d-rendering-modern-dining-room-living-room-with-luxury-decor_105762-1934.jpg') }}"
-                alt="CASA VEE — The Art of Transforming a Home"
-                class="h-full w-full object-cover object-center"
-            />
+            <iframe
+                src="https://www.youtube.com/embed/yxY39IhiHVA?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=yxY39IhiHVA&amp;controls=0&amp;playsinline=1"
+                title="CASA VEE interior transformation video"
+                class="pointer-events-none absolute left-1/2 top-1/2 h-[56.25vw] min-h-full w-[177.78vh] min-w-full -translate-x-1/2 -translate-y-1/2"
+                allow="autoplay; encrypted-media"
+                referrerpolicy="strict-origin-when-cross-origin"
+                tabindex="-1"
+                aria-hidden="true"
+            ></iframe>
             <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/45 to-casavee-black"></div>
         </div>
 
@@ -131,11 +135,16 @@
                 <div class="lg:col-span-6">
                     <div class="grid grid-cols-1 sm:grid-cols-12 gap-5 items-end">
                         <div class="sm:col-span-7 overflow-hidden rounded-xs shadow-lg">
-                            <img
-                                src="{{ asset('storage/images/general/3d-rendering-loft-luxury-living-room-with-shelf-near-dining-table_105762-2053.jpg') }}"
-                                alt="Casa Vee Interior Vision"
-                                class="aspect-[4/5] w-full object-cover"
-                            />
+                            <div class="relative aspect-[4/5] w-full bg-casavee-black">
+                                <iframe
+                                    src="https://www.youtube.com/embed/yxY39IhiHVA?mute=0&amp;controls=1&amp;playsinline=1"
+                                    title="Casa Vee interior transformation video"
+                                    class="absolute inset-0 h-full w-full"
+                                    allow="autoplay; encrypted-media; picture-in-picture"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen
+                                ></iframe>
+                            </div>
                         </div>
                         <div class="sm:col-span-5 space-y-5">
                             <div class="overflow-hidden rounded-xs shadow-md">

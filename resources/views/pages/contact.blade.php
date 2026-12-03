@@ -61,50 +61,50 @@
                         <div class="mt-8 space-y-5 pt-6 border-t border-white/15">
                             <div>
                                 <p class="text-[11px] font-medium uppercase tracking-[0.18em] text-casavee-gold">
-                                    Preferred Public Contact
+                                    Cell / WhatsApp
                                 </p>
                                 <a
-                                    href="mailto:hello@casaveeinteriors.com"
-                                    class="mt-1 inline-block text-base sm:text-lg font-medium text-white hover:text-casavee-gold transition-colors break-all"
+                                    href="tel:+254741800092"
+                                    class="mt-1 inline-block text-base sm:text-lg font-medium text-white hover:text-casavee-gold transition-colors"
                                 >
-                                    hello@casaveeinteriors.com
+                                    +254741800092
                                 </a>
                             </div>
 
                             <div>
-                                <p class="text-[11px] font-medium uppercase tracking-[0.18em] text-white/60">
-                                    Project &amp; Consultation Desk
-                                </p>
-                                <a
-                                    href="mailto:projects@casaveeinteriors.com"
-                                    class="mt-1 inline-block text-sm text-white/85 hover:text-casavee-gold transition-colors break-all"
-                                >
-                                    projects@casaveeinteriors.com
-                                </a>
-                            </div>
-
-                            <div>
-                                <p class="text-[11px] font-medium uppercase tracking-[0.18em] text-white/60">
-                                    General Information
+                                <p class="text-[11px] font-medium uppercase tracking-[0.18em] text-casavee-gold">
+                                    Official Email
                                 </p>
                                 <a
                                     href="mailto:info@casaveeinteriors.com"
-                                    class="mt-1 inline-block text-sm text-white/85 hover:text-casavee-gold transition-colors break-all"
+                                    class="mt-1 inline-block text-base sm:text-lg font-medium text-white hover:text-casavee-gold transition-colors break-all"
                                 >
                                     info@casaveeinteriors.com
                                 </a>
                             </div>
 
-                            <div>
-                                <p class="text-[11px] font-medium uppercase tracking-[0.18em] text-white/60">
-                                    Founder &amp; Creative Director Office
+                            <div class="pt-4 border-t border-white/15">
+                                <p class="text-[11px] font-medium uppercase tracking-[0.18em] text-casavee-gold">
+                                    Social Media
                                 </p>
-                                <a
-                                    href="mailto:vera@casaveeinteriors.com"
-                                    class="mt-1 inline-block text-sm text-white/85 hover:text-casavee-gold transition-colors break-all"
-                                >
-                                    vera@casaveeinteriors.com
-                                </a>
+                                <div class="mt-2.5 flex flex-wrap items-center gap-3">
+                                    <a
+                                        href="https://www.instagram.com/casaveeinteriors"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="inline-flex items-center gap-2 rounded-xs border border-white/15 bg-white/[0.04] px-3.5 py-2 text-xs text-white/85 hover:border-casavee-gold hover:text-casavee-gold transition-colors"
+                                    >
+                                        <span>Instagram: @casaveeinteriors</span>
+                                    </a>
+                                    <a
+                                        href="https://www.tiktok.com/@casaveeinteriors"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="inline-flex items-center gap-2 rounded-xs border border-white/15 bg-white/[0.04] px-3.5 py-2 text-xs text-white/85 hover:border-casavee-gold hover:text-casavee-gold transition-colors"
+                                    >
+                                        <span>TikTok: casaveeinteriors</span>
+                                    </a>
+                                </div>
                             </div>
 
                             <div class="pt-4 border-t border-white/15">
@@ -163,7 +163,7 @@
                                     WhatsApp &amp; Direct Consultation Follow-Up
                                 </h3>
                                 <p class="mt-1.5 text-xs leading-relaxed text-casavee-black/75">
-                                    Include your active WhatsApp number in the form so our studio team can coordinate your consultation directly via WhatsApp and email.
+                                    Connect directly on WhatsApp at <a href="https://wa.me/254741800092" target="_blank" rel="noopener noreferrer" class="font-semibold underline hover:text-casavee-gold">+254741800092</a> or include your active WhatsApp number in the form so our studio team can coordinate your consultation.
                                 </p>
                             </div>
                         </div>

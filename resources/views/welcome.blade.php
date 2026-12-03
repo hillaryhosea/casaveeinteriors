@@ -7,9 +7,9 @@
 
         <title>CasaVee Interiors — Luxury Interior Design &amp; Space Transformation</title>
 
-        <link rel="icon" href="/favicon.ico" sizes="any">
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+        <link rel="icon" href="{{ asset('casavee-roof-icon.png') }}?v=2" type="image/png">
+        <link rel="shortcut icon" href="{{ asset('casavee-roof-icon.png') }}?v=2" type="image/png">
+        <link rel="apple-touch-icon" href="{{ asset('casavee-roof-icon.png') }}?v=2">
 
         <link rel="preconnect" href="https://fonts.bunny.net">
         <link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:300,400,500,600,700|cormorant-garamond:400,500,600,700&display=swap" rel="stylesheet" />
@@ -656,10 +656,16 @@
                                 <span>Start Your Project</span>
                             </a>
                             <a
-                                href="mailto:hello@casaveeinteriors.com"
+                                href="mailto:info@casaveeinteriors.com"
                                 class="text-xs tracking-[0.16em] uppercase text-white/70 hover:text-casavee-gold transition-colors"
                             >
-                                hello@casaveeinteriors.com
+                                info@casaveeinteriors.com
+                            </a>
+                            <a
+                                href="tel:+254741800092"
+                                class="text-xs tracking-[0.16em] uppercase text-white/70 hover:text-casavee-gold transition-colors"
+                            >
+                                +254741800092
                             </a>
                         </div>
                     </div>
